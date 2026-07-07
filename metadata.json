@@ -1,0 +1,6 @@
+{
+  "name": "Smart Agriculture Assistant",
+  "description": "An AI-ready smart farming assistant featuring full-stack JWT authentication, responsive dashboards, crop health recommendations, and soil condition telemetry simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
